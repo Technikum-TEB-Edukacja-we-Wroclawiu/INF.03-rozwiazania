@@ -1,0 +1,20 @@
+-- Zapytanie 1
+SELECT imie, nazwisko
+FROM rezerwacje
+WHERE wyzywienie = 3;
+
+-- Zapytanie 2
+SELECT COUNT(*) AS liczba_rezerwacji
+FROM rezerwacje
+WHERE Wycieczki_id = 2 AND wylot = 'Warszawa';
+
+-- Zapytanie 3
+SELECT w.miejsce, r.imie, r.nazwisko
+FROM wycieczki AS w
+JOIN rezerwacje AS r ON r.Wycieczki_id = w.id;
+
+-- Zapytanie 4
+SELECT w.miejsce, SUM(r.osob) AS liczba_osob
+FROM wycieczki AS w
+JOIN rezerwacje AS r ON r.Wycieczki_id = w.id
+GROUP BY w.id, w.miejsce;

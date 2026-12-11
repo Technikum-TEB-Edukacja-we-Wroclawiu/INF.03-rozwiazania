@@ -1,0 +1,15 @@
+body { font-family: Verdana, sans-serif; background: #D4F1F4; color: #05445E; }
+main.logowanie, header, .tabela { background: #75E6DA; border-radius: 5px; box-shadow: 10px 10px 5px LightBlue; }
+main.logowanie { width: 50em; margin: auto; padding: 20px; }
+header { margin: 40px; }
+header, h1, h2, form { text-align: center; }
+form { margin: 10px; }
+form label, form input { margin: 10px; }
+button { width: 14em; }
+footer { text-align: right; }
+.tabela { margin: 40px; padding: 20px; }
+table { margin: auto; border-collapse: collapse; }
+table, tr { border: 1px solid #189AB4; }
+th, td { padding: 10px; }
+a { text-decoration: none; }
+tbody tr:hover { background: rgba(255, 255, 255, .8); }

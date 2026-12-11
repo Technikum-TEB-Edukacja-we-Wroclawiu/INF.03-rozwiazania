@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="pl">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Biuro turystyczne</title>
+    <link rel="stylesheet" href="styl.css">
+    <script src="skrypt.js" defer></script>
+</head>
+<body>
+<header><h1>Rezerwacja wycieczek</h1></header>
+<main>
+    <nav>
+        <button id="przyciskUczestnik" type="button" onclick="uczestnik()">Uczestnik</button>
+        <button id="przyciskRezerwacja" type="button" onclick="rezerwacja()">Rezerwacja</button>
+    </nav>
+    <section id="sekcjaUczestnik">
+        <h2>Dane Klienta</h2>
+        <img src="pliki4/osoba.png" alt="Klient">
+        <fieldset id="daneUczestnika">
+            <label for="imie">Imię</label><input id="imie" type="text">
+            <label for="nazwisko">Nazwisko</label><input id="nazwisko" type="text">
+        </fieldset>
+        <p><a href="wycieczki.html">Do strony głównej</a></p>
+    </section>
+    <section id="sekcjaRezerwacja">
+        <h2>Dane rezerwacji</h2>
+        <fieldset id="daneRezerwacji" disabled>
+            <div class="karuzela">
+                <span onclick="zmienWycieczke(-1)" aria-label="Poprzednia wycieczka">&#10094;</span>
+                <img id="zdjecie" src="pliki4/1.jpg" alt="wycieczka">
+                <span onclick="zmienWycieczke(1)" aria-label="Następna wycieczka">&#10095;</span>
+            </div>
+            <h4 id="nazwaWycieczki">Barcelona</h4>
+            <label for="liczbaOsob">Liczba osób:</label>
+            <input id="liczbaOsob" type="number" min="1" max="4" value="2">
+            <label for="wylot">Miejsce wylotu:</label>
+            <select id="wylot"><option>Warszawa</option><option>Kraków</option><option>Wrocław</option></select>
+            <div class="wyzywienie">
+                <label><input type="radio" name="wyzywienie" checked>Śniadania</label>
+                <label><input type="radio" name="wyzywienie">Śniadania i obiadokolacje</label>
+                <label><input type="radio" name="wyzywienie">All inclusive</label>
+            </div>
+            <button type="button">Sprawdź cenę</button>
+        </fieldset>
+    </section>
+    <aside class="galeria">
+        <img src="pliki4/1.jpg" alt="wycieczki"><img src="pliki4/2.jpg" alt="wycieczki"><img src="pliki4/3.jpg" alt="wycieczki">
+        <img src="pliki4/1.jpg" alt="wycieczki"><img src="pliki4/2.jpg" alt="wycieczki"><img src="pliki4/3.jpg" alt="wycieczki">
+        <img src="pliki4/1.jpg" alt="wycieczki"><img src="pliki4/2.jpg" alt="wycieczki"><img src="pliki4/3.jpg" alt="wycieczki">
+    </aside>
+</main>
+<footer><p>Autor strony: <em>WPISZ_NUMER_ZDAJĄCEGO</em></p></footer>
+</body>
+</html>

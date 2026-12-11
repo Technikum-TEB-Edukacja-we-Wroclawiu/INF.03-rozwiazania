@@ -1,0 +1,12 @@
+* { font-family: "Trebuchet MS", sans-serif; box-sizing: border-box; }
+header, footer { background: #B17948; color: white; padding: 5px; text-align: center; }
+nav { background: #D9A97E; color: white; text-align: center; padding: 1rem; }
+nav a { color: white; font-size: 150%; margin: 30px; }
+main { display: grid; grid-template-columns: 40% 60%; }
+section { height: 200px; padding: 1rem; }
+section.prawa { height: 120px; }
+#listaRecept { height: 400px; overflow: auto; }
+img { float: right; margin: 20px; width: 100px; }
+h4 { text-align: right; color: red; font-size: 120%; }
+.recepty { background: PeachPuff; margin: 20px 40px; padding: 20px; border-radius: 20px; }
+.recepty:hover { background: #D9A97E; }

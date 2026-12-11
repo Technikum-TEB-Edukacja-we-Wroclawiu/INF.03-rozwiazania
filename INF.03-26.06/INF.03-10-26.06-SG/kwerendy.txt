@@ -1,0 +1,24 @@
+-- Zapytanie 1
+SELECT imie, nazwisko
+FROM Diagnosta
+ORDER BY nazwisko DESC;
+
+-- Zapytanie 2
+SELECT DATE(data) AS data, COUNT(*) AS liczba_zlecen
+FROM Zlecenie
+GROUP BY DATE(data);
+
+-- Zapytanie 3
+SELECT z.data
+FROM Zlecenie AS z
+JOIN Pacjent AS p ON p.id = z.idPacjenta
+WHERE p.nazwisko = 'Nowicki';
+
+-- Zapytanie 4
+SELECT p.imie, p.nazwisko, p.pesel,
+       z.data AS data_zlecenia,
+       w.data AS data_wykonania,
+       w.plik
+FROM Pacjent AS p
+JOIN Zlecenie AS z ON z.idPacjenta = p.id
+LEFT JOIN Wynik AS w ON w.idZlecenia = z.id;

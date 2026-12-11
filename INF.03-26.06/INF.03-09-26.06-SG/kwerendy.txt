@@ -1,0 +1,24 @@
+-- Zapytanie 1
+SELECT imie, nazwisko
+FROM Kelnerzy
+ORDER BY nazwisko DESC;
+
+-- Zapytanie 2
+SELECT COUNT(*) AS liczba_zamowien
+FROM Zamowienia AS z
+JOIN Stoliki AS s ON s.id = z.idStolika
+WHERE s.numerStolika = 3 AND s.sala = 1;
+
+-- Zapytanie 3
+SELECT DISTINCT p.nazwa
+FROM Potrawy AS p
+JOIN ZamowieniaPotrawy AS zp ON zp.idPotrawy = p.id
+JOIN Zamowienia AS z ON z.id = zp.idZamowienia
+WHERE DATE(z.dataZlozenia) = '2024-06-09';
+
+-- Zapytanie 4
+CREATE USER 'administrator'@'localhost' IDENTIFIED BY 'boss123!';
+
+-- Zapytanie 5
+ALTER TABLE Potrawy
+MODIFY cena DECIMAL(6, 2) NOT NULL;

@@ -1,0 +1,23 @@
+-- Zapytanie 1
+SELECT nazwa, nazwaNaukowa, sredniaDlugoscZycia
+FROM gatunki
+WHERE rodzaj = 2
+ORDER BY sredniaDlugoscZycia DESC;
+
+-- Zapytanie 2
+SELECT d.id, d.stanZdrowia, g.nazwa
+FROM drzewa AS d
+JOIN gatunki AS g ON g.id = d.gatunek_id
+WHERE d.dataPosadzenia = '2008-06-06';
+
+-- Zapytanie 3
+SELECT rodzaj, COUNT(*) AS `ilość`
+FROM gatunki
+GROUP BY rodzaj;
+
+-- Zapytanie 4
+SELECT g.nazwa, d.dataPosadzenia, d.stanZdrowia
+FROM drzewa AS d
+JOIN gatunki AS g ON g.id = d.gatunek_id
+JOIN lokalizacje AS l ON l.id = d.lokalizacja_id
+WHERE l.opis = 'Gdańsk, Polska' AND g.nazwa LIKE '%a';

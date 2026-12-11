@@ -1,0 +1,10 @@
+* { font-family: Garamond, serif; text-align: center; }
+header, footer { background: SkyBlue; padding: 8px; margin: 10px; border-radius: 20px; }
+main { display: flex; flex-wrap: wrap; }
+aside { width: 30%; }
+section { width: 68%; height: 300px; overflow: auto; }
+article { background: AliceBlue; height: 280px; padding: 8px; margin: 10px; border-radius: 20px; width: 100%; }
+img { margin: 4px; display: inline-block; max-height: 190px; }
+table { width: 90%; border: 1px dotted black; margin: auto; }
+a { display: block; background: DodgerBlue; color: white; width: 65%; font-size: 130%; margin: 10px auto; text-decoration: none; }
+a:hover { background: RoyalBlue; }
