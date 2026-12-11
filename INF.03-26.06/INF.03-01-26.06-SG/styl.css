@@ -1,0 +1,11 @@
+* { font-family: "Comic Sans MS", sans-serif; }
+body { margin: 0; }
+header, main { width: 70%; text-align: center; }
+header, aside { background: PaleTurquoise; border-radius: 20px; }
+header { height: 100px; padding: 2%; }
+aside { float: left; width: 25%; height: 700px; line-height: 2; }
+main { margin-left: 27%; }
+section { height: 400px; margin: 10px 50px; border: 1px dashed DimGray; overflow: auto; }
+footer { clear: both; padding-top: 10px; }
+.miniatura { height: 200px; padding: 10px; opacity: .8; transition: opacity 1s; }
+.miniatura:hover { opacity: 1; }

@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="pl">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Fotel</title>
+    <link rel="stylesheet" href="styl.css">
+    <script src="skrypt.js" defer></script>
+</head>
+<body>
+<header><h1>Sklep meblowy</h1><hr></header>
+<main>
+    <section>
+        <img id="glownyObraz" class="obraz" src="pliki3/fotel1.png" alt="fotel" onclick="otworzOkno()">
+        <div class="miniatury">
+            <img class="miniatura" src="pliki3/fotel1.png" alt="miniatura" onclick="zmienObraz(this)">
+            <img class="miniatura" src="pliki3/fotel2.png" alt="miniatura" onclick="zmienObraz(this)">
+            <img class="miniatura" src="pliki3/fotel3.png" alt="miniatura" onclick="zmienObraz(this)">
+        </div>
+        <div class="okno" id="okno"><span class="zamknij" onclick="zamknijOkno()">&times;</span><img class="obrazOkno" id="obrazOkno" alt="fotel"></div>
+    </section>
+    <article>
+        <h2>Żółty Fotel</h2>
+        <div id="opis"></div>
+        <strong>Wybierz wariant fotela</strong>
+        <select><option>wariant 1</option><option>wariant 2</option><option>wariant 3</option></select>
+        <p><button type="button">KUP TERAZ</button></p>
+        <p><a href="sklep.html">Do strony głównej</a></p>
+    </article>
+</main>
+<footer><hr><p>Autor strony: <em>WPISZ_NUMER_ZDAJĄCEGO</em></p></footer>
+</body>
+</html>

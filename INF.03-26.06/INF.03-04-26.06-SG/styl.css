@@ -1,0 +1,17 @@
+* { font-family: "Bookman Old Style", serif; box-sizing: border-box; }
+body { background: AliceBlue; }
+header, footer { background: SkyBlue; text-align: center; padding: 1px; border-radius: 15px; }
+main { display: flex; flex-wrap: wrap; }
+nav { width: 90%; text-align: center; }
+section { width: 45%; height: 640px; padding: 1rem; }
+section img { width: 70%; }
+fieldset { border: 0; }
+.karuzela { display: flex; align-items: center; justify-content: space-around; }
+.karuzela img { width: 70%; }
+label { display: block; margin: 3px; }
+.wyzywienie label { display: inline-block; }
+aside { width: 10%; height: 700px; overflow: hidden; }
+.galeria img { width: 100%; }
+span { font-size: 200%; cursor: pointer; }
+button { background: SkyBlue; width: 45%; border-radius: 15px; padding: 15px 40px; margin: 3px 2%; }
+#przyciskUczestnik { background: DodgerBlue; }

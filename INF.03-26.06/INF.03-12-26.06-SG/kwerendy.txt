@@ -1,0 +1,23 @@
+-- Zapytanie 1
+SELECT model, rozmiar_ramy, rozmiar_kol, kolor, cena
+FROM rowery
+WHERE typ = 'górski' AND cena <= 4500;
+
+-- Zapytanie 2
+SELECT p.nazwa,
+       MIN(r.cena) AS `najtańszy`,
+       AVG(r.cena) AS `średnia cena`,
+       MAX(r.cena) AS `najdroższy`
+FROM producenci AS p
+JOIN rowery AS r ON r.producent_id = p.id
+GROUP BY p.id, p.nazwa;
+
+-- Zapytanie 3
+SELECT id, model, typ, rozmiar_kol
+FROM rowery
+WHERE model LIKE '%Carbon%' AND rozmiar_ramy = 'L';
+
+-- Zapytanie 4
+UPDATE rowery
+SET cena = cena * 0.75
+WHERE typ = 'gravel';

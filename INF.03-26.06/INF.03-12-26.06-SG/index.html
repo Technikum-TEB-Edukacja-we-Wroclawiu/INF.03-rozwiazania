@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="pl">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Salon rowerowy</title><link rel="stylesheet" href="styl.css"><script src="skrypty.js" defer></script></head>
+<body>
+<header>
+    <img src="pliki22/1.jpg" alt="rower"><img src="pliki22/2.jpg" alt="rower"><img src="pliki22/3.jpg" alt="rower"><img src="pliki22/4.jpg" alt="rower"><img src="pliki22/5.jpg" alt="rower">
+</header>
+<main>
+    <h1>Dobierz rozmiar ramy roweru do wzrostu</h1>
+    <h2>Wybierz rodzaj roweru</h2>
+    <label class="klasa_etykiety" title="górski z kołami 29"><input type="radio" name="typ" value="0.26" checked>górski z kołami 29</label>
+    <label class="klasa_etykiety" title="szosa"><input type="radio" name="typ" value="0.3">szosa</label>
+    <label class="klasa_etykiety" title="trekking"><input type="radio" name="typ" value="0.28">trekking</label>
+    <h2>Podaj swój wzrost</h2>
+    <input id="suwak" type="range" min="100" max="220" value="150">
+    <input id="wzrost" type="number" min="100" max="220" value="150">
+    <button id="sprawdz" class="klasa_etykiety" type="button">Sprawdź</button>
+    <p id="wynik"></p>
+</main>
+<aside>
+    <h1>Polecane firmy</h1>
+    <p class="logo1 prawa">cup</p><p class="logo2">glass</p><p class="logo1 srodek">spoon</p><p class="logo2 prawa">teaspoon</p><p class="logo1">fork</p>
+</aside>
+<footer class="typy">
+    <h4>Oferowane typy rowerów</h4>
+    <ul><li>górskie<ul><li>koła 29 cali</li><li>koła 26 cali</li></ul></li><li>szosowe</li><li>miejskie</li></ul>
+</footer>
+<footer class="informacje">
+    <h4>Informacje</h4>
+    <table><tbody><tr><td>Autor:</td><td>WPISZ_NUMER_ZDAJĄCEGO</td></tr><tr><td>Aktualna data:</td><td id="data"></td></tr></tbody></table>
+</footer>
+</body>
+</html>

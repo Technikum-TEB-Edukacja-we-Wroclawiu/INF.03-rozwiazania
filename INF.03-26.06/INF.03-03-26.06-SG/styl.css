@@ -1,0 +1,11 @@
+* { font-family: "Century Gothic", sans-serif; }
+body { background: Beige; font-size: 140%; }
+header, footer { text-align: center; padding: 20px; }
+main { display: flex; }
+section, article { width: 50%; height: 600px; }
+.obraz { width: 40%; padding: 20px; border: 1px solid Tan; cursor: pointer; }
+.miniatura { width: 15%; cursor: pointer; }
+.okno { display: none; position: fixed; left: 0; top: 0; width: 80%; height: 100%; background: rgba(0, 0, 0, .7); z-index: 1; }
+.obrazOkno { display: block; margin: auto; max-width: 90%; max-height: 90%; }
+.zamknij { position: absolute; top: 15px; right: 35px; color: Beige; font-size: 40px; font-weight: bold; cursor: pointer; }
+button { background: Tan; border-radius: 20px; padding: 10px; font-size: 150%; }

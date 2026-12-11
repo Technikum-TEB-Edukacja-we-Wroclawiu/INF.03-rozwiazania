@@ -1,0 +1,15 @@
+* { font-family: Verdana, sans-serif; border-radius: 5px; }
+body { background: #D1E2C4; }
+header, main { display: flex; }
+.naglowekL { width: 80%; background: #778A35; height: 200px; }
+.naglowekP { width: 20%; background: #778A35; height: 200px; text-align: center; }
+h1 { font-size: 50px; padding-left: 200px; }
+h3 { font-size: 30px; font-style: italic; padding-left: 200px; }
+.zamowienie { background: #EBEBE8; width: 25%; }
+.potrawy { width: 75%; display: flex; flex-wrap: wrap; }
+.danie { background: #778A35; text-align: center; margin: 20px; flex: 1 1 25%; cursor: pointer; }
+img { width: 90%; }
+.danie img { margin: 15px; height: 150px; }
+.danie:hover { outline: 2px solid white; }
+footer { background: #778A35; margin-top: 10px; padding: 10px; text-align: right; }
+button { background: #778A35; padding: 5px; }
