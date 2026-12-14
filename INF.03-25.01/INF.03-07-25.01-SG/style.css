@@ -1,0 +1,63 @@
+* {
+    font-family: Helvetica, sans-serif;
+}
+
+body {
+    background-color: LightSalmon;
+    text-align: center;
+    margin: 0;
+}
+
+.kontener {
+    display: flow-root;
+}
+
+header img {
+    width: 100%;
+}
+
+.lewy-gorny {
+    float: left;
+    width: 30%;
+    height: 400px;
+}
+
+.lewy-dolny {
+    float: left;
+    clear: left;
+    background-color: DarkSalmon;
+    width: 30%;
+    height: 100px;
+}
+
+.prawy {
+    float: right;
+    background-color: DarkSalmon;
+    width: 70%;
+    height: 500px;
+    overflow: auto;
+}
+
+img {
+    width: 100%;
+}
+
+.filtr {
+    font-style: italic;
+    font-size: 200%;
+    padding: 10px;
+}
+
+.filtr:hover {
+    color: GhostWhite;
+}
+
+table,
+td {
+    border: 1px dotted Maroon;
+}
+
+table {
+    width: 70%;
+    margin: 0 auto;
+}

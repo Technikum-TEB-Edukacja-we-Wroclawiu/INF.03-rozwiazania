@@ -1,0 +1,42 @@
+body {
+    font-family: Georgia, serif;
+    text-align: center;
+    background-color: LightSteelBlue;
+    margin: 0;
+}
+
+.formularz {
+    padding-top: 20px;
+}
+
+main {
+    height: 400px;
+    padding: 30px;
+    overflow: auto;
+}
+
+footer {
+    background-color: Orange;
+    padding: 10px;
+}
+
+img {
+    width: 80%;
+}
+
+table {
+    width: 70%;
+    margin: 0 auto;
+    border: 1px dotted Maroon;
+}
+
+td,
+th {
+    border: 1px dotted Maroon;
+    padding: 5px;
+}
+
+tr:hover {
+    background-color: SteelBlue;
+    color: white;
+}

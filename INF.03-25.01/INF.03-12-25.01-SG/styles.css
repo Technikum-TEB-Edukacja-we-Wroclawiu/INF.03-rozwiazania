@@ -1,0 +1,66 @@
+* {
+    font-family: Verdana, sans-serif;
+}
+
+body {
+    background: linear-gradient(Teal, AliceBlue);
+    color: white;
+    text-align: center;
+    margin: 0 20px;
+}
+
+img {
+    width: 100%;
+    display: block;
+    position: fixed;
+    top: 70px;
+    z-index: -1;
+}
+
+nav {
+    position: relative;
+    z-index: 1;
+}
+
+a {
+    font-size: 130%;
+    margin: 30px;
+    color: white;
+}
+
+header {
+    background-color: rgba(160, 82, 45, 0.6);
+    padding: 10px;
+    margin-top: 100px;
+    border-radius: 15px 15px 0 0;
+}
+
+main {
+    position: relative;
+    background-color: SandyBrown;
+    padding: 30px;
+}
+
+footer {
+    position: relative;
+    background-color: Sienna;
+    padding: 30px;
+    border-radius: 0 0 15px 15px;
+}
+
+h1 {
+    text-shadow: 2px 2px 5px black;
+}
+
+table {
+    margin: 0 auto;
+    width: 70%;
+    background-color: Sienna;
+    border-collapse: collapse;
+}
+
+table,
+td,
+th {
+    border: 1px solid SandyBrown;
+}

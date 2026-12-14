@@ -1,0 +1,21 @@
+-- Zapytanie 1
+SELECT LOWER(nazwa)
+FROM wojewodztwa;
+
+-- Zapytanie 2
+SELECT COUNT(*) AS liczba_miast
+FROM miasta
+WHERE id_wojewodztwa = 1;
+
+-- Zapytanie 3
+SELECT miasta.nazwa, wojewodztwa.nazwa AS wojewodztwo
+FROM miasta
+JOIN wojewodztwa ON miasta.id_wojewodztwa = wojewodztwa.id
+WHERE miasta.nazwa LIKE 'Lu%'
+ORDER BY miasta.nazwa ASC;
+
+-- Zapytanie 4
+SELECT wojewodztwa.nazwa, COUNT(miasta.id) AS `Liczba miast`
+FROM wojewodztwa
+LEFT JOIN miasta ON wojewodztwa.id = miasta.id_wojewodztwa
+GROUP BY wojewodztwa.id, wojewodztwa.nazwa;

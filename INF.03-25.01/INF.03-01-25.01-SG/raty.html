@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kursy komputerowe</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="skrypt.js" defer></script>
+</head>
+<body>
+    <header><img src="baner.png" alt="kursy komputerowe"></header>
+    <nav>
+        <a href="index.html">Strona główna</a>
+        <a href="raty.html">Koszt rat</a>
+        <a href="https://moje-szkolenia.pl/">Nasz partner</a>
+    </nav>
+    <main>
+        <h3>Oblicz miesięczną ratę</h3>
+        <form id="raty-form">
+            <label class="kontrolki"><input id="react" type="checkbox"> Kurs React.js</label>
+            <label class="kontrolki"><input id="javascript" type="checkbox"> Kurs JavaScript</label>
+            <label class="kontrolki" for="liczba-rat">Liczba rat:</label>
+            <input class="kontrolki" id="liczba-rat" type="number" min="1" step="1" required>
+            <label class="kontrolki" for="miasto">Miasto:</label>
+            <select class="kontrolki" id="miasto">
+                <option>Warszawa</option>
+                <option>Katowice</option>
+                <option>Gdańsk</option>
+            </select>
+            <button class="kontrolki" type="submit">Oblicz</button>
+            <p id="wynik" aria-live="polite"></p>
+        </form>
+    </main>
+    <footer><p>Autor strony: 00000000000</p></footer>
+</body>
+</html>
